@@ -1,0 +1,16 @@
+[workspace]
+name = "llama-mojo"
+channels = ["https://conda.modular.com/max-nightly", "conda-forge"]
+platforms = ["osx-arm64"]
+version = "0.1.0"
+
+[tasks]
+run    = "mojo run main.mojo"
+test   = "mojo test tests/"
+
+[dependencies]
+mojo   = ">=0.26.2.0.dev2026022505,<0.27"
+python = ">=3.12"
+
+[pypi-dependencies]
+numpy  = ">=1.26"
